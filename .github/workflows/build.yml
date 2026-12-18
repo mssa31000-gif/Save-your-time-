@@ -11,7 +11,7 @@ jobs:
       - uses: actions/checkout@v5
 
       - name: Unzip project
-        run: unzip -q SaveYourTime-logo.zip -d proj
+        run: unzip -q jjj*.zip -d proj
 
       - uses: actions/setup-java@v5
         with:
